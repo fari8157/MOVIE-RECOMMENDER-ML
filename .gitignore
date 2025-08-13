@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Django database
+db.sqlite3
+
+# Static and media
+/media/
+staticfiles/
+
+# IDE/editor settings
+.vscode/
+.idea/
